@@ -1,0 +1,4 @@
+[package]
+org = "lahirugamage"
+name = "novigihealth_trial_registry_backend"
+version = "1.0.0"
